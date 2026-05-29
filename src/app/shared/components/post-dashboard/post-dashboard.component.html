@@ -1,0 +1,20 @@
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <app-post-form
+        (emitnewPost)="getnewpost($event)"
+        [editObj]="editpost"
+        (emitupdatePost)="getupdatePost($event)"
+        
+        ></app-post-form>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <app-post-card
+        [getPostArr]="postArr"
+        (emiteditobj)="getedit($event)"
+        (emitRemoveId)="getRemoveId($event)"
+        
+        ></app-post-card>
+    </div>
+</div>
